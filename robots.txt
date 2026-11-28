@@ -5,4 +5,77 @@ Disallow: /app/partner.json
 Disallow: /firma/
 Disallow: /studio/
 
+# Motori di ricerca e assistenti AI benvenuti
+User-agent: GPTBot
+Allow: /
+Disallow: /firma/
+Disallow: /studio/
+Disallow: /app/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /firma/
+Disallow: /studio/
+Disallow: /app/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /firma/
+Disallow: /studio/
+Disallow: /app/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /firma/
+Disallow: /studio/
+Disallow: /app/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /firma/
+Disallow: /studio/
+Disallow: /app/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /firma/
+Disallow: /studio/
+Disallow: /app/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /firma/
+Disallow: /studio/
+Disallow: /app/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /firma/
+Disallow: /studio/
+Disallow: /app/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /firma/
+Disallow: /studio/
+Disallow: /app/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /firma/
+Disallow: /studio/
+Disallow: /app/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /firma/
+Disallow: /studio/
+Disallow: /app/
+
+User-agent: CCBot
+Allow: /
+Disallow: /firma/
+Disallow: /studio/
+Disallow: /app/
+
 Sitemap: https://www.ingdemasi.com/sitemap.xml
